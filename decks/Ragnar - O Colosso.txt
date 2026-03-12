@@ -1,0 +1,18 @@
+### Rumble Wrestling Card Game Deck: Ragnar - O Colosso
+1 001_Ragnar_O_Colosso_
+3 003_Power_Punch
+3 005_Powerbomb
+2 007_Investida_Bruta
+2 012_Pose_de_Dur_o
+2 011_Postura_de_Domin_ncia
+3 009_Respirar_Fundo
+3 015_For_a_Impar_vel
+3 017__ltimo_F_lego
+3 056_Investida_de_Ombro
+3 059_Golpe_da_Multid_o
+2 062_Chamado_da_Torcida
+2 067_Sim_Sim_Sim_
+2 068_Interfer_ncia_Neutra
+2 069_Resistir_Dor
+2 072_A_Jaula
+2 084_Mesa_Quebrada

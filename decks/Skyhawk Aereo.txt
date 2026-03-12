@@ -1,0 +1,19 @@
+### Rumble Wrestling Card Game Deck: Skyhawk Aereo
+1 036_Skyhawk
+2 038_Voadora
+2 039_Chute_Girat_rio
+1 041_Ataque_das_Cordas
+3 042_Hurricane
+2 043_V_o_Desdenhoso
+2 044_Pose_A_rea
+3 045_Recupera_o_gil
+2 046_Prepara_o_para_o_Voo
+2 047_Chamar_a_aten_o
+3 048_Medir_a_Dist_ncia
+2 049_Ova_o
+3 050_Impulso_A_reo
+3 060_Recuperar_F_lego
+3 063_Prepara_o_de_Golpe
+2 062_Chamado_da_Torcida
+3 067_Sim_Sim_Sim_
+1 073_Plataforma_Aerea

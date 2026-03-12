@@ -1,0 +1,19 @@
+### Rumble Wrestling Card Game Deck: Aeroghoul
+1 037_AeroGhoul
+3 038_Voadora
+3 042_Hurricane
+3 043_V_o_Desdenhoso
+3 044_Pose_A_rea
+3 047_Chamar_a_aten_o
+3 048_Medir_a_Dist_ncia
+2 050_Impulso_A_reo
+1 051_Desvio_Espetacular
+3 052_Reflexo_A_reo
+2 057_Cabe_ada
+2 058_Chute_Baixo
+2 059_Golpe_da_Multid_o
+2 060_Recuperar_F_lego
+2 061_Provoca_o
+2 063_Prepara_o_de_Golpe
+1 066_N_o_N_o_N_o_
+2 073_Plataforma_Aerea

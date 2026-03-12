@@ -1,0 +1,19 @@
+### Rumble Wrestling Card Game Deck: Gale Control
+1 018_Gale
+3 020_Chave_de_Bra_o
+2 021_SPEAR_
+3 022_Fast_Punch
+2 024_Sequ_ncia_T_cnica
+3 025_Golpe_de_Transi_o
+2 026_Contra_Golpe_Preciso
+2 027_Reposicionamento_T_tico
+2 028_Virando_o_jogo
+2 029_Manipula_o_de_Ritmo
+1 030_Pronto_para_a_esquiva
+3 031_Sil_ncio_do_P_blico
+3 032_Esquiva_Calculada
+2 034_Reviravolta
+3 053_Jab
+2 054_Direto
+2 055_Cruzado
+2 064_Ler_o_Oponente
